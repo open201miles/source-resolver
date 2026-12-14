@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Review follow-up: neutral ignore patterns & honest security contact (2026-12-14)
+
+- **`.gitignore`**: removed the three device-name conflict patterns (the generic `*-conflict-*` and `*.sync-conflict-*` remain) and narrowed `*dump*` to `*.dump` and `*_dump.*`; the contract test no longer requires host-suffixed patterns.
+- **`SECURITY.md` / `CODE_OF_CONDUCT.md`**: removed the e-mail addresses that are not verified as deliverable; while private vulnerability reporting is disabled, reporters send a minimal `Security contact request` issue without technical details and agree a private channel there.
+- **`TODO.md`**: already untracked in this branch.
+
 ### Pfad A: Privacy-Gate-Bereinigung, Packaging- & CI-Matrix-Härtung, PVR-Korrektur & Vertragstests (2026-11-24)
 
 - **Privacy-Gate-Konformität** (`CHANGELOG.md`, `llms.txt`, `tests/test_pointer_check.py`, `tests/test_metadata.py`): Hostspezifische Gerätenamen und konkrete Benutzerpfade durch generische Platzhalter (`*-<HOST>.*`, `C:\Users\<username>\...`) ersetzt sowie lokale File-URI-Verweise in `llms.txt` auf relative Repository-Pfade umgestellt (`repo_privacy_gate` exit 0).

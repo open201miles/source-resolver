@@ -41,9 +41,6 @@ LOCK.permissions.json
 *-conflict-*
 *.sync-conflict-*
 *.sync-temp-*
-*-ASUS-GEI.*
-*-WORKSTATION-LG.*
-*-WORKSTATION.*
 * (kopie)*
 * (copy)*
 Thumbs.db
@@ -68,7 +65,8 @@ desktop.ini
 *.sqlite3
 *.bachdb*
 *export*.csv
-*dump*
+*.dump
+*_dump.*
 inbox_config*
 TO-DECIDE-USER*
 data/

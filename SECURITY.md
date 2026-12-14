@@ -39,8 +39,8 @@
 
 If you identify a potential security issue or vulnerability in `source-resolver`, please report it privately:
 
-1. **Email Contacts (Primary / Preferred):** Send detailed technical findings to `security@open-bricks.org` and `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`, or contact `@lukisch` directly).
-2. **GitHub Private Vulnerability Reporting:** Currently disabled on this repository; please use the private email channels above instead of opening public issues.
+1. **GitHub Private Vulnerability Reporting:** Currently disabled on this repository (as of 2026-12-14), so there is no private advisory form yet.
+2. **Contact request (current fallback):** open an issue titled `Security contact request` ([bug report template](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) that contains **no technical details** (no affected component, no reproduction steps, no exploit). The maintainer replies there and agrees a private channel with you; do not post details before that. No e-mail address is published here because none has been verified as deliverable.
 
 **Service Level Agreement (SLA):**
 - **Acknowledgment:** Within 48 hours.
@@ -80,8 +80,8 @@ Please do not disclose security issues through public GitHub issues or public pu
 
 Sollten Sie eine Sicherheitslücke oder Unregelmäßigkeit in `source-resolver` feststellen, melden Sie diese bitte vertraulich:
 
-1. **E-Mail-Kontakt (Primär / Bevorzugt):** Senden Sie den Befund an `security@open-bricks.org` und `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`, oder direkt an `@lukisch`).
-2. **GitHub Private Vulnerability Reporting:** Für dieses Repository derzeit deaktiviert; nutzen Sie daher bitte ausschließlich die genannten vertraulichen E-Mail-Kontakte.
+1. **GitHub Private Vulnerability Reporting:** Für dieses Repository derzeit (Stand 2026-12-14) deaktiviert; es gibt daher noch kein privates Meldeformular.
+2. **Kontaktanfrage (derzeitiger Ausweg):** Eröffnen Sie ein Issue mit dem Titel `Security contact request` ([Bug-Report-Vorlage](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) **ohne technische Details** (keine betroffene Komponente, keine Reproduktionsschritte, kein Exploit). Der Maintainer antwortet dort und vereinbart mit Ihnen einen privaten Kanal; bis dahin keine Details posten. Hier ist keine E-Mail-Adresse angegeben, weil keine als zustellbar verifiziert ist.
 
 **Service Level Agreement (SLA):**
 - **Erstreaktion / Empfangsbestätigung:** Innerhalb von 48 Stunden.

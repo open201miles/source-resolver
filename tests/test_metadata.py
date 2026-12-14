@@ -97,9 +97,6 @@ def test_gitignore_hygiene_patterns():
     # Multi-host sync conflicts (checked without literal device names in source)
     assert "*-conflict-*" in content
     assert "*.sync-conflict-*" in content
-    assert re.search(r"^\*-[A-Z0-9_-]+\.\*$", content, re.MULTILINE), (
-        ".gitignore must guard host-suffixed sync conflict patterns"
-    )
     assert "Thumbs.db" in content
     assert "desktop.ini" in content
 
@@ -170,9 +167,8 @@ def test_security_policy_contract():
     assert "5 Werktagen" in content
 
     # Reporting email contacts
-    assert "security@open-bricks.org" in content
-    assert "security@ellmos.ai" in content
-    assert "lukas@open-bricks.org" in content
+    assert "Security contact request" in content
+    assert "security@" not in content
 
     # Architectural invariant coverage
     assert "Local-First" in content or "Local-first" in content or "local" in content.lower()
@@ -255,8 +251,7 @@ def test_community_governance_contract():
     assert "## Deutsch" in coc_text
     assert "## English" in coc_text
     assert "Contributor Covenant v2.1" in coc_text
-    assert "security@ellmos.ai" in coc_text
-    assert "security@open-bricks.org" in coc_text
+    assert "Security contact request" in coc_text
 
     contrib_path = REPO_ROOT / "CONTRIBUTING.md"
     assert contrib_path.is_file(), "CONTRIBUTING.md must exist"
@@ -414,7 +409,7 @@ def test_pytest_basetemp_isolation_and_norecursedirs_contract():
         assert entry in norecursedirs, f"norecursedirs must exclude {entry}"
 
     gitignore_text = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8")
-    for pattern in (".pytest_temp/", ".pytest_tmp/", "*.bachdb*", "*export*.csv", "*dump*", "BEFUNDE.md"):
+    for pattern in (".pytest_temp/", ".pytest_tmp/", "*.bachdb*", "*export*.csv", "*.dump", "*_dump.*", "BEFUNDE.md"):
         assert pattern in gitignore_text, f".gitignore must guard {pattern}"
 
 
