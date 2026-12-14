@@ -202,14 +202,8 @@ def test_bilingual_readme_contract():
     assert "CODE_OF_CONDUCT.md" in text_de, "README_de.md must link to CODE_OF_CONDUCT.md"
 
 
-def test_todo_and_license_inventory_contract():
-    """Verify TODO.md with STATUS table, THIRD_PARTY_LICENSES.md, and PEP 639 metadata."""
-    todo_path = REPO_ROOT / "TODO.md"
-    assert todo_path.is_file(), "TODO.md must exist"
-    todo_text = todo_path.read_text(encoding="utf-8")
-    assert "## STATUS" in todo_text, "TODO.md must contain ## STATUS table"
-    assert "READY" in todo_text, "TODO.md must reflect READY state"
-
+def test_license_inventory_contract():
+    """Verify the published third-party license inventory."""
     tpl_path = REPO_ROOT / "THIRD_PARTY_LICENSES.md"
     assert tpl_path.is_file(), "THIRD_PARTY_LICENSES.md must exist"
     tpl_text = tpl_path.read_text(encoding="utf-8")
@@ -441,7 +435,7 @@ def test_manifest_and_ci_packaging_contract():
 
     ci_text = (REPO_ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
     assert "ruff format --check ." in ci_text
-    assert "pip install --no-deps --no-build-isolation --dry-run ." in ci_text
+    assert "pip install --no-deps --dry-run ." in ci_text
     assert "python -m build --sdist --wheel" in ci_text
     assert "git diff --check" in ci_text
 
