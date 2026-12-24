@@ -13,18 +13,14 @@
 [![Version](https://img.shields.io/badge/version-0.1.4-blue.svg)](pyproject.toml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Security SLA](https://img.shields.io/badge/Security%20SLA-48h%20%7C%205d-blue.svg)](SECURITY.md)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
-[![Tests: Pytest](https://img.shields.io/badge/Tests-Pytest%2061%2F61%20Passed-brightgreen.svg)](tests/)
 [![Architecture](https://img.shields.io/badge/Architecture-Sequence%20Diagram-blueviolet.svg)](ARCHITECTURE.md)
 [![Code Style: Ruff](https://img.shields.io/badge/Code%20Style-Ruff-black.svg)](https://github.com/astral-sh/ruff)
 [![Contributing](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-v2.1-green.svg)](CODE_OF_CONDUCT.md)
 [![LLM Context](https://img.shields.io/badge/LLM%20Context-llms.txt-orange.svg)](llms.txt)
-[![Zero Network Egress](https://img.shields.io/badge/Network-Zero%20Egress-brightgreen.svg)](SECURITY.md)
 [![Architecture: Local-First](https://img.shields.io/badge/Architecture-Local--First-blue.svg)](ARCHITECTURE.md)
 [![CLI Preview](https://img.shields.io/badge/CLI-Visual%20Preview-blueviolet.svg)](assets/cli-session-preview.svg)
-[![Verified](https://img.shields.io/badge/Verified-2026--11--24-brightgreen.svg)](tests/)
 
 > [!NOTE]
 > **AI & LLM Integration Notice**: This repository includes an [`llms.txt`](llms.txt) index file tailored for automated context ingestion, agentic system prompts, and LLM code understanding.
