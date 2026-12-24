@@ -18,7 +18,7 @@ Version: 0.1.4
 - **Pointer-existence check** (`pointer_check.py`): reusable, motivated by a three-week-dead pointer that went unnoticed.
 - **CLI & Module runner**: `source-resolver resolve|confirm|list-roles|check-pointer` and `python -m source_resolver`.
 - **Visual CLI Session Preview** (`assets/cli-session-preview.svg`): vector-based terminal demonstration of all 5 resolution stages.
-- **Automated Contract Tests** (`tests/test_metadata.py`): continuous validation of PEP 621 metadata, version parity, CI matrix definitions, .gitignore hygiene, and SECURITY.md SLA commitments.
+- **Automated Contract Tests** (`tests/test_metadata.py`): continuous validation of PEP 621 metadata, version parity, CI matrix definitions, .gitignore hygiene, and SECURITY.md SLA goals.
 - **`grounding-seed`** is the lifecycle around this resolver (need -> search -> connect -> self-provision -> migrate); no second resolver is built there.
 - **BACH tool registry adapter** (`resources.bach.tool_registry`): calls `bach_api.tool_registry.list()` through a short-lived bridge, returns only structured read-only data, and never resolves `tool_patterns`.
 - **System Architecture & Sequence Flow** (`ARCHITECTURE.md`): complete 5-stage resolution sequence diagram and flowchart.
