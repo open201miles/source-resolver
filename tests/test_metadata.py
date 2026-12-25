@@ -440,14 +440,17 @@ def test_manifest_and_ci_packaging_contract():
 
 
 def test_pvr_disabled_reporting_and_adapter_doc_parity_contract():
-    """Verify PVR-aware reporting channels and README parity with registered adapters."""
+    """Verify PVR-enabled reporting channels, fallback, and README parity with registered adapters."""
     from source_resolver.adapters import ADAPTERS
 
     security_text = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     coc_text = (REPO_ROOT / "CODE_OF_CONDUCT.md").read_text(encoding="utf-8")
-    assert "/security/advisories/new" not in security_text
-    assert "/security/advisories" not in coc_text
-    assert "disabled" in security_text.lower() and "deaktiviert" in security_text.lower()
+    advisory_url = "https://github.com/open201miles/source-resolver/security/advisories/new"
+    assert advisory_url in security_text
+    assert advisory_url in coc_text
+    assert "Security contact request" in security_text
+    assert "disabled" not in security_text.lower() and "deaktiviert" not in security_text.lower()
+    assert "disabled" not in coc_text.lower() and "deaktiviert" not in coc_text.lower()
 
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")

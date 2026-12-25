@@ -39,8 +39,8 @@
 
 If you identify a potential security issue or vulnerability in `source-resolver`, please report it privately:
 
-1. **GitHub Private Vulnerability Reporting:** Currently disabled on this repository (as of 2026-12-14), so there is no private advisory form yet.
-2. **Contact request (current fallback):** open an issue titled `Security contact request` ([bug report template](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) that contains **no technical details** (no affected component, no reproduction steps, no exploit). The maintainer replies there and agrees a private channel with you; do not post details before that. No e-mail address is published here because none has been verified as deliverable.
+1. **GitHub Private Vulnerability Reporting (Preferred):** Open a private advisory via [GitHub Security Advisories](https://github.com/open201miles/source-resolver/security/advisories/new).
+2. **Fallback (if the advisory form is unavailable):** open an issue titled `Security contact request` ([bug report template](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) that contains **no technical details** (no affected component, no reproduction steps, no exploit). The maintainer replies there and agrees a private channel with you; do not post details before that. No e-mail address is published here because none has been verified as deliverable.
 
 **Service Level Agreement (SLA):**
 - **Acknowledgment:** Within 48 hours.
@@ -80,8 +80,8 @@ Please do not disclose security issues through public GitHub issues or public pu
 
 Sollten Sie eine Sicherheitslücke oder Unregelmäßigkeit in `source-resolver` feststellen, melden Sie diese bitte vertraulich:
 
-1. **GitHub Private Vulnerability Reporting:** Für dieses Repository derzeit (Stand 2026-12-14) deaktiviert; es gibt daher noch kein privates Meldeformular.
-2. **Kontaktanfrage (derzeitiger Ausweg):** Eröffnen Sie ein Issue mit dem Titel `Security contact request` ([Bug-Report-Vorlage](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) **ohne technische Details** (keine betroffene Komponente, keine Reproduktionsschritte, kein Exploit). Der Maintainer antwortet dort und vereinbart mit Ihnen einen privaten Kanal; bis dahin keine Details posten. Hier ist keine E-Mail-Adresse angegeben, weil keine als zustellbar verifiziert ist.
+1. **GitHub Private Vulnerability Reporting (Bevorzugt):** Öffnen Sie ein privates Advisory über [GitHub Security Advisories](https://github.com/open201miles/source-resolver/security/advisories/new).
+2. **Ausweichweg (falls das Meldeformular nicht verfügbar ist):** Eröffnen Sie ein Issue mit dem Titel `Security contact request` ([Bug-Report-Vorlage](https://github.com/open201miles/source-resolver/issues/new?template=bug_report.md&title=Security+contact+request)) **ohne technische Details** (keine betroffene Komponente, keine Reproduktionsschritte, kein Exploit). Der Maintainer antwortet dort und vereinbart mit Ihnen einen privaten Kanal; bis dahin keine Details posten. Hier ist keine E-Mail-Adresse angegeben, weil keine als zustellbar verifiziert ist.
 
 **Service Level Agreement (SLA):**
 - **Erstreaktion / Empfangsbestätigung:** Innerhalb von 48 Stunden.
